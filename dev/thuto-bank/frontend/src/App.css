@@ -1,0 +1,9 @@
+.page { max-width: 640px; margin: 0 auto; padding: 24px; font-family: system-ui, sans-serif; }
+.accounts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
+.account { padding: 16px; border: 1px solid #ddd; border-radius: 10px; }
+.account strong { display: block; font-size: 1.5rem; }
+.account small { color: #666; }
+.transfer { padding: 16px; border: 1px solid #ddd; border-radius: 10px; }
+.transfer label { display: block; margin-bottom: 12px; }
+.transfer input, .transfer select { display: block; width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+.transfer button { padding: 10px 16px; }

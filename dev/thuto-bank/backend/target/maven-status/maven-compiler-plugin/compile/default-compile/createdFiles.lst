@@ -1,0 +1,9 @@
+za\thutobank\HelloResource.class
+za\thutobank\TransferRequest.class
+za\thutobank\RestConfig.class
+za\thutobank\Account.class
+za\thutobank\TransferService.class
+za\thutobank\BankExceptionMapper.class
+za\thutobank\AccountResource.class
+za\thutobank\BankException.class
+za\thutobank\TransferResource.class
